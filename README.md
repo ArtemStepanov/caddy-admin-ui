@@ -111,7 +111,7 @@ See the [Caddy Admin API documentation](https://caddyserver.com/docs/api) for sc
 
 ## Development
 
-Go 1.25.13 and Node.js 24 are declared in `mise.toml`.
+Go 1.27.4 and Node.js 24 are declared in `mise.toml`.
 
 ```bash
 make deps

@@ -6,7 +6,7 @@ Caddy Admin UI is a web UI for managing Caddy server routes without manually edi
 
 ### Prerequisites
 
-Go 1.25.13 and Node.js 24 are managed by `mise.toml`. GCC is required for CGO/SQLite builds.
+Go 1.27.4 and Node.js 24 are managed by `mise.toml`. GCC is required for CGO/SQLite builds.
 
 ### Common Commands
 

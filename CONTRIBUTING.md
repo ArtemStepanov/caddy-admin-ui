@@ -11,7 +11,7 @@ Thanks for improving Caddy Admin UI.
 
 ## Local checks
 
-Install Go 1.25.13 and Node.js 24 (`mise install` is supported), then run:
+Install Go 1.27.4 and Node.js 24 (`mise install` is supported), then run:
 
 ```bash
 make deps
