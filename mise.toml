@@ -1,6 +1,6 @@
 [tools]
 node = "24"
-go = "1.25.13"
+go = "1.27.4"
 
 [settings]
 windows_shim_mode = "symlink"

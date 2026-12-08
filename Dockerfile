@@ -12,7 +12,7 @@ COPY web/ ./
 RUN npm run build
 
 # Build backend
-FROM golang:1.25.13-alpine AS backend-builder
+FROM golang:1.27.4-alpine AS backend-builder
 
 # Install build dependencies
 RUN apk add --no-cache gcc musl-dev sqlite-dev
@@ -33,7 +33,8 @@ RUN CGO_ENABLED=1 GOOS=linux go build -ldflags="-s -w -X github.com/ArtemStepano
 FROM alpine:3.24
 
 # Install runtime dependencies
-RUN apk add --no-cache ca-certificates sqlite-libs tzdata \
+RUN apk upgrade --no-cache \
+    && apk add --no-cache ca-certificates sqlite-libs tzdata \
     && addgroup -S caddy-admin-ui \
     && adduser -S -G caddy-admin-ui -h /app caddy-admin-ui
 
